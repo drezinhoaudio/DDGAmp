@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img" aria-labelledby="title description">
+  <title id="title">DDG Amp frequency shaping and harmonic behavior</title>
+  <desc id="description">A logarithmic frequency map of the four band filters and EQ points, plus a schematic showing fundamental and harmonic components created by asymmetric and symmetric nonlinear stages. It is not a measured response or spectrum plot.</desc>
+  <defs>
+    <style>
+      .bg { fill: #10151d; }
+      .panel { fill: #1a222e; stroke: #344153; stroke-width: 1.5; }
+      .title { fill: #f1f5fa; font: 700 27px "Segoe UI", sans-serif; }
+      .subtitle { fill: #aab6c7; font: 14px "Segoe UI", sans-serif; }
+      .heading { fill: #f1f5fa; font: 700 17px "Segoe UI", sans-serif; }
+      .body { fill: #c4cfdd; font: 14px "Segoe UI", sans-serif; }
+      .small { fill: #91a2b8; font: 12px "Segoe UI", sans-serif; }
+      .axis { stroke: #91a2b8; stroke-width: 1.5; }
+      .grid { stroke: #344153; stroke-width: 1; stroke-dasharray: 4 5; }
+      .low { fill: #5dd6c0; fill-opacity: 0.2; stroke: #5dd6c0; stroke-width: 1.5; }
+      .lowmid { fill: #ba8df2; fill-opacity: 0.18; stroke: #ba8df2; stroke-width: 1.5; }
+      .highmid { fill: #f0ad70; fill-opacity: 0.18; stroke: #f0ad70; stroke-width: 1.5; }
+      .high { fill: #9c9ae8; fill-opacity: 0.18; stroke: #9c9ae8; stroke-width: 1.5; }
+      .marker { stroke: #f1f5fa; stroke-width: 2; }
+      .harmonic { fill: #5dd6c0; }
+      .harmonic-even { fill: #f0ad70; }
+      .callout { fill: #202a38; stroke: #45566d; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect class="bg" width="1160" height="760"/>
+  <text class="title" x="36" y="48">DDG Amp | Frequency shaping &amp; harmonics</text>
+  <text class="subtitle" x="36" y="74">Filter map and harmonic families; neither panel is a measured analyzer trace.</text>
+
+  <rect class="panel" x="30" y="100" width="1100" height="325" rx="14"/>
+  <text class="heading" x="55" y="135">Frequency-selective paths (logarithmic frequency axis)</text>
+  <text class="small" x="55" y="157">Cutoffs overlap; EQ frequencies are centers / shelf transition points, not brick-wall boundaries.</text>
+
+  <rect class="low" x="120" y="190" width="184" height="50" rx="6"/>
+  <rect class="lowmid" x="304" y="190" width="176" height="50" rx="6"/>
+  <rect class="highmid" x="480" y="190" width="489" height="50" rx="6"/>
+  <rect class="high" x="969" y="190" width="68" height="50" rx="6"/>
+  <text class="body" x="212" y="221" text-anchor="middle">Low LP</text>
+  <text class="body" x="392" y="221" text-anchor="middle">Low-mid band-pass</text>
+  <text class="body" x="724" y="221" text-anchor="middle">High-mid HP</text>
+  <text class="small" x="1003" y="221" text-anchor="middle">High</text>
+
+  <line class="axis" x1="120" y1="255" x2="1037" y2="255"/>
+  <line class="grid" x1="304" y1="180" x2="304" y2="327"/>
+  <line class="grid" x1="480" y1="180" x2="480" y2="327"/>
+  <line class="grid" x1="969" y1="180" x2="969" y2="327"/>
+  <g class="small" text-anchor="middle">
+    <text x="120" y="276">20 Hz</text>
+    <text x="304" y="276">80 Hz</text>
+    <text x="480" y="276">300 Hz</text>
+    <text x="731" y="276">2 kHz</text>
+    <text x="823" y="276">4 kHz</text>
+    <text x="969" y="276">12 kHz</text>
+    <text x="1037" y="276">20 kHz</text>
+  </g>
+  <g class="marker">
+    <line x1="266" y1="290" x2="266" y2="320"/>
+    <line x1="333" y1="290" x2="333" y2="320"/>
+    <line x1="480" y1="290" x2="480" y2="320"/>
+    <line x1="731" y1="290" x2="731" y2="320"/>
+    <line x1="823" y1="290" x2="823" y2="320"/>
+  </g>
+  <g class="small">
+    <text x="55" y="345">Post-EQ: 60 Hz shelf; 100 / 300 Hz and 2 kHz peaks; 4 kHz Presence shelf.</text>
+    <text x="55" y="366">Defaults: post-EQ gains are 0 dB. A separate fixed +12 dB high shelf transitions at 2 kHz before it.</text>
+    <text x="55" y="389">Low / high bands also add 2 ms / 5 ms half-level repeats, producing frequency-dependent comb ripple.</text>
+    <text x="55" y="410">Cabinet convolution adds the selected IR response; compressor and distortion are level-dependent.</text>
+  </g>
+
+  <rect class="panel" x="30" y="445" width="1100" height="285" rx="14"/>
+  <text class="heading" x="55" y="480">Harmonic generation from a sinusoid</text>
+  <text class="small" x="55" y="502">Illustrative harmonic locations only; bar heights do not represent measured levels.</text>
+
+  <rect class="callout" x="55" y="520" width="355" height="160" rx="10"/>
+  <text class="body" x="75" y="550">Asymmetric tube shaper</text>
+  <text class="small" x="75" y="575">tanh(d*x) + 0.1*tanh(d*x)^2</text>
+  <text class="small" x="75" y="598">Small-signal: d*x + 0.1*d^2*x^2 - (d^3/3)*x^3 + ...</text>
+  <text class="small" x="75" y="621">The x^2 term creates even harmonics (and DC);</text>
+  <text class="small" x="75" y="642">the x^3 term and stronger saturation create odd harmonics.</text>
+  <text class="small" x="75" y="663">The 10 Hz DC blocker reduces the resulting DC component.</text>
+
+  <line class="axis" x1="475" y1="665" x2="1090" y2="665"/>
+  <line class="axis" x1="475" y1="530" x2="475" y2="665"/>
+  <text class="small" x="475" y="690">Harmonic number (frequency = n * f0)</text>
+  <text class="small" x="452" y="538" transform="rotate(-90 452 538)">Relative level varies</text>
+  <rect class="harmonic" x="520" y="580" width="42" height="85" rx="4"/>
+  <rect class="harmonic-even" x="630" y="610" width="42" height="55" rx="4"/>
+  <rect class="harmonic" x="740" y="595" width="42" height="70" rx="4"/>
+  <rect class="harmonic-even" x="850" y="625" width="42" height="40" rx="4"/>
+  <rect class="harmonic" x="960" y="635" width="42" height="30" rx="4"/>
+  <g class="body" text-anchor="middle">
+    <text x="541" y="575">f0</text>
+    <text x="651" y="605">2f0</text>
+    <text x="761" y="590">3f0</text>
+    <text x="871" y="620">4f0</text>
+    <text x="981" y="630">5f0</text>
+  </g>
+  <text class="small" x="475" y="713">Orange: even; teal: odd. Symmetric mid-band modes are odd-symmetric; biased Fuzz can add even harmonics.</text>
+</svg>

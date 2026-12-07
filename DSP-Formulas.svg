@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2520" viewBox="0 0 1600 2520" role="img" aria-labelledby="title description">
+  <title id="title">DDG Amp DSP formulas</title>
+  <desc id="description">A visual reference of the gain, compressor, waveshaper, distortion, equalizer, cabinet convolution, and output equations used by DDG Amp.</desc>
+  <defs>
+    <style>
+      .bg { fill: #10151d; }
+      .panel { fill: #1a222e; stroke: #344153; stroke-width: 1.5; }
+      .title { fill: #f1f5fa; font: 700 34px "Segoe UI", sans-serif; }
+      .subtitle { fill: #aab6c7; font: 16px "Segoe UI", sans-serif; }
+      .heading { fill: #f1f5fa; font: 700 20px "Segoe UI", sans-serif; }
+      .label { fill: #5dd6c0; font: 700 15px "Segoe UI", sans-serif; letter-spacing: 1px; }
+      .body { fill: #c4cfdd; font: 16px "Segoe UI", sans-serif; }
+      .formula { fill: #f1f5fa; font: 16px Consolas, "Courier New", monospace; }
+      .note { fill: #91a2b8; font: 14px "Segoe UI", sans-serif; }
+      .divider { stroke: #344153; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="2520"/>
+  <text class="title" x="48" y="58">DDG Amp | DSP formula sheet</text>
+  <text class="subtitle" x="48" y="88">Equations and fixed values from the plugin DSP. See DSP-Reference.md for detailed notes and context.</text>
+
+  <rect class="panel" x="35" y="115" width="1530" height="485" rx="14"/>
+  <text class="heading" x="65" y="155">1. Gain envelope and soft-knee compression</text>
+  <text class="label" x="65" y="190">BASIC CONVERSIONS AND SMOOTHING</text>
+  <text class="formula" x="65" y="220">Linear gain:   g = 10^(dB / 20)</text>
+  <text class="formula" x="65" y="247">One-pole:      a = exp(-1 / (Fs * tau))</text>
+  <text class="formula" x="65" y="274">               s[n] = a*s[n-1] + (1-a)*v[n]</text>
+  <text class="label" x="65" y="315">INPUT COMPRESSOR | threshold -35 dB, ratio 4:1, knee 6 dB, attack 20 ms, release 10 ms</text>
+  <text class="formula" x="65" y="345">g_in = 10^(inputGain_dB / 20)       u[n] = input[n] * g_in</text>
+  <text class="formula" x="65" y="372">e[n] = a*e[n-1] + (1-a)*abs(u[n])  L[n] = 20*log10(max(e[n], 1e-6))</text>
+  <text class="formula" x="65" y="411">o = L - T                            r = 1/R - 1</text>
+  <text class="formula" x="65" y="438">G_reduction(o) = 0                         if o &lt;= -K/2</text>
+  <text class="formula" x="65" y="465">G_reduction(o) = r*(o + K/2)^2 / (2*K)     if -K/2 &lt; o &lt; K/2</text>
+  <text class="formula" x="65" y="492">G_reduction(o) = r*o                       if o &gt;= K/2</text>
+  <text class="formula" x="65" y="531">compressed = u * 10^(G_reduction / 20)</text>
+  <text class="formula" x="65" y="558">Input makeup: (-18 - T)*(1 - 1/R) = +12.75 dB</text>
+  <line class="divider" x1="65" y1="575" x2="1535" y2="575"/>
+  <text class="note" x="65" y="593">The reduction value is non-positive. The input compressor is followed by the tube shaper shown below.</text>
+
+  <rect class="panel" x="35" y="620" width="1530" height="340" rx="14"/>
+  <text class="heading" x="65" y="660">2. Tube saturation, parallel bands, and repeats</text>
+  <text class="label" x="65" y="698">ASYMMETRIC TUBE CURVE</text>
+  <text class="formula" x="65" y="728">q = tanh(d*x)                         Tube(x, d) = q + 0.1*q^2</text>
+  <text class="formula" x="65" y="755">Small-signal: Tube(x,d) ~= d*x + 0.1*d^2*x^2 - (d^3/3)*x^3 + ...</text>
+  <text class="body" x="65" y="785">Input-comp drive d=1.15; Low d=8 with 85% wet; High d=12 with 100% wet.</text>
+  <text class="formula" x="65" y="818">Low(x) = 0.15*x + 0.85*Tube(x, 8)       High(x) = Tube(x, 12)</text>
+  <line class="divider" x1="65" y1="840" x2="1535" y2="840"/>
+  <text class="label" x="65" y="870">ONE REPEAT, NO FEEDBACK</text>
+  <text class="formula" x="65" y="900">y[n] = x[n] + 0.5*x[n-D]       D = round(Fs * delay_ms / 1000)</text>
+  <text class="formula" x="65" y="928">|H(f)| = |1 + 0.5*exp(-j*2*pi*f*D/Fs)|    Low delay=2 ms; High delay=5 ms</text>
+  <text class="note" x="65" y="950">The squared term creates even harmonics; odd powers create odd harmonics.</text>
+
+  <rect class="panel" x="35" y="980" width="1530" height="410" rx="14"/>
+  <text class="heading" x="65" y="1020">3. Mid-band distortion and power compensation</text>
+  <text class="label" x="65" y="1060">WAVESHAPERS | drive d = 1x to 60x (24x default)</text>
+  <text class="formula" x="65" y="1090">Soft Clip: tanh(2.5 * tanh(d*x))</text>
+  <text class="formula" x="65" y="1118">Hard Clip: clamp(d*x, -1, 1)</text>
+  <text class="formula" x="65" y="1146">Fuzz:      (tanh(2*d*x + b) - tanh(b)) / (1 - tanh(b)^2), b=0.3</text>
+  <text class="formula" x="65" y="1174">Foldback:  (2/pi) * asin(sin(d*x))</text>
+  <text class="formula" x="65" y="1202">Extreme:   clamp(2 * tanh(2*d*x), -1, 1)</text>
+  <line class="divider" x1="65" y1="1222" x2="1535" y2="1222"/>
+  <text class="label" x="65" y="1252">AUTO-LEVEL | power detector 100 ms; compensation smoothing 50 ms</text>
+  <text class="formula" x="65" y="1282">P_in[n]  = a*P_in[n-1]  + (1-a)*x[n]^2</text>
+  <text class="formula" x="65" y="1310">P_out[n] = a*P_out[n-1] + (1-a)*distorted[n]^2</text>
+  <text class="formula" x="65" y="1338">g_target = clamp(sqrt(P_in/P_out), 0.1, 1) if P_in&gt;1e-10 and P_out&gt;P_in; else 1</text>
+  <text class="formula" x="65" y="1366">g_comp[n] = a_c*g_comp[n-1] + (1-a_c)*g_target</text>
+  <text class="note" x="65" y="1382">Enabled output = distorted*g_comp*10^(6/20); bypassed band passes its input unchanged.</text>
+
+  <rect class="panel" x="35" y="1410" width="1530" height="755" rx="14"/>
+  <text class="heading" x="65" y="1450">4. Bus compression and EQ biquads</text>
+  <text class="label" x="65" y="1490">BUS GLUE | threshold -12 dB, ratio 3:1, knee 6 dB, attack 20 ms, release 10 ms</text>
+  <text class="formula" x="65" y="1520">Use the same soft-knee G_reduction(o) above with T=-12 dB, R=3, K=6 dB.</text>
+  <text class="formula" x="65" y="1548">Bus output = summed bands * 10^(G_reduction / 20) * 10^(6/20)</text>
+  <line class="divider" x1="65" y1="1568" x2="1535" y2="1568"/>
+  <text class="label" x="65" y="1598">BIQUAD DEFINITION | Peaking Q=0.707; shelves slope S=1</text>
+  <text class="formula" x="65" y="1628">H(z) = (b0 + b1*z^-1 + b2*z^-2) / (1 + a1*z^-1 + a2*z^-2)</text>
+  <text class="formula" x="65" y="1656">A = 10^(gain_dB / 40)       w = 2*pi*frequency/Fs       c = cos(w)</text>
+  <text class="label" x="65" y="1690">PEAKING FILTER</text>
+  <text class="formula" x="65" y="1718">alpha = sin(w)/(2*Q)       a0 = 1 + alpha/A</text>
+  <text class="formula" x="65" y="1746">b0=(1+alpha*A)/a0   b1=-2*c/a0   b2=(1-alpha*A)/a0</text>
+  <text class="formula" x="65" y="1774">a1=-2*c/a0          a2=(1-alpha/A)/a0</text>
+  <text class="label" x="65" y="1808">LOW SHELF</text>
+  <text class="formula" x="65" y="1836">alpha=sin(w)/sqrt(2)   beta=2*sqrt(A)*alpha   a0=(A+1)+(A-1)*c+beta</text>
+  <text class="formula" x="65" y="1864">b0=A*((A+1)-(A-1)*c+beta)/a0</text>
+  <text class="formula" x="65" y="1892">b1=2*A*((A-1)-(A+1)*c)/a0</text>
+  <text class="formula" x="65" y="1920">b2=A*((A+1)-(A-1)*c-beta)/a0</text>
+  <text class="formula" x="65" y="1948">a1=-2*((A-1)+(A+1)*c)/a0   a2=((A+1)+(A-1)*c-beta)/a0</text>
+  <text class="label" x="65" y="1982">HIGH SHELF</text>
+  <text class="formula" x="65" y="2010">alpha=sin(w)/sqrt(2)   beta=2*sqrt(A)*alpha   a0=(A+1)-(A-1)*c+beta</text>
+  <text class="formula" x="65" y="2038">b0=A*((A+1)+(A-1)*c+beta)/a0</text>
+  <text class="formula" x="65" y="2066">b1=-2*A*((A-1)+(A+1)*c)/a0</text>
+  <text class="formula" x="65" y="2094">b2=A*((A+1)+(A-1)*c-beta)/a0</text>
+  <text class="formula" x="65" y="2122">a1=2*((A-1)-(A+1)*c)/a0   a2=((A+1)-(A-1)*c-beta)/a0</text>
+  <text class="note" x="65" y="2150">Fixed pre-EQ: +12 dB high shelf at 2 kHz. User EQ: shelves at 60 Hz / 4 kHz; peaks at 100 Hz / 300 Hz / 2 kHz.</text>
+
+  <rect class="panel" x="35" y="2185" width="1530" height="300" rx="14"/>
+  <text class="heading" x="65" y="2225">5. Cabinet, DC blocking, and final output</text>
+  <text class="label" x="65" y="2265">CABINET CONVOLUTION</text>
+  <text class="formula" x="65" y="2295">y[n] = sum_k h[k]*x[n-k]       (selected IR is trimmed and normalized)</text>
+  <text class="label" x="65" y="2330">10 Hz DC BLOCKER</text>
+  <text class="formula" x="65" y="2360">y[n] = x[n] - x[n-1] + a*y[n-1]       a = exp(-2*pi*10/Fs)</text>
+  <text class="label" x="65" y="2395">OUTPUT</text>
+  <text class="formula" x="65" y="2425">wet = clamp(DCblocked * 10^(output_dB/20), -1.5, 1.5)</text>
+  <text class="formula" x="65" y="2453">out = dry + (wet - dry)*bypassMix       (bypass mix ramps over 50 ms)</text>
+  <text class="note" x="65" y="2477">Input/output gain ramps are 20 ms. Formula sheet companion to DSP-Reference.md.</text>
+</svg>
