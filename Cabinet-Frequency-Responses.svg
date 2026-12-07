@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title description">
+  <title id="title">DDG Amp cabinet impulse response frequency curves</title>
+  <desc id="description">One-twelfth-octave-smoothed magnitude responses measured from the six bundled cabinet impulse responses, each normalized to its own level at one kilohertz.</desc>
+  <style>
+    .bg{fill:#10151d}.panel{fill:#1e2b3d;stroke:#345995;stroke-width:1.5}.title{fill:#eac435;font:700 28px Arial,sans-serif}.subtitle{fill:#b7d5d4;font:15px Arial,sans-serif}.axis{stroke:#b7d5d4;stroke-width:1.4}.grid{stroke:#345995;stroke-width:1;stroke-dasharray:3 5}.zero{stroke:#cea0ae;stroke-width:1.4;stroke-dasharray:7 4}.tick{fill:#b7d5d4;font:13px Arial,sans-serif}.legend{fill:#e6edf5;font:15px Arial,sans-serif}.heading{fill:#eac435;font:700 16px Arial,sans-serif}.note{fill:#b7d5d4;font:13px Arial,sans-serif}
+  </style>
+  <rect class="bg" width="1200" height="820"/>
+  <text class="title" x="36" y="46">DDG Amp | Cabinet frequency responses</text>
+  <rect class="panel" x="28" y="96" width="1144" height="522" rx="14"/>
+  <line class="grid" x1="100.0" y1="555.0" x2="1140.0" y2="555.0"/>
+  <text class="tick" x="88.0" y="559.0" text-anchor="end">-60 dB</text>
+  <line class="grid" x1="100.0" y1="496.7" x2="1140.0" y2="496.7"/>
+  <text class="tick" x="88.0" y="500.7" text-anchor="end">-50 dB</text>
+  <line class="grid" x1="100.0" y1="438.3" x2="1140.0" y2="438.3"/>
+  <text class="tick" x="88.0" y="442.3" text-anchor="end">-40 dB</text>
+  <line class="grid" x1="100.0" y1="380.0" x2="1140.0" y2="380.0"/>
+  <text class="tick" x="88.0" y="384.0" text-anchor="end">-30 dB</text>
+  <line class="grid" x1="100.0" y1="321.7" x2="1140.0" y2="321.7"/>
+  <text class="tick" x="88.0" y="325.7" text-anchor="end">-20 dB</text>
+  <line class="grid" x1="100.0" y1="263.3" x2="1140.0" y2="263.3"/>
+  <text class="tick" x="88.0" y="267.3" text-anchor="end">-10 dB</text>
+  <line class="zero" x1="100.0" y1="205.0" x2="1140.0" y2="205.0"/>
+  <text class="tick" x="88.0" y="209.0" text-anchor="end">0 dB</text>
+  <line class="grid" x1="100.0" y1="146.7" x2="1140.0" y2="146.7"/>
+  <text class="tick" x="88.0" y="150.7" text-anchor="end">10 dB</text>
+  <line class="grid" x1="100.0" y1="135.0" x2="100.0" y2="555.0"/>
+  <text class="tick" x="100.0" y="578.0" text-anchor="middle">20 Hz</text>
+  <line class="grid" x1="238.0" y1="135.0" x2="238.0" y2="555.0"/>
+  <text class="tick" x="238.0" y="578.0" text-anchor="middle">50 Hz</text>
+  <line class="grid" x1="342.3" y1="135.0" x2="342.3" y2="555.0"/>
+  <text class="tick" x="342.3" y="578.0" text-anchor="middle">100 Hz</text>
+  <line class="grid" x1="446.7" y1="135.0" x2="446.7" y2="555.0"/>
+  <text class="tick" x="446.7" y="578.0" text-anchor="middle">200 Hz</text>
+  <line class="grid" x1="584.6" y1="135.0" x2="584.6" y2="555.0"/>
+  <text class="tick" x="584.6" y="578.0" text-anchor="middle">500 Hz</text>
+  <line class="grid" x1="689.0" y1="135.0" x2="689.0" y2="555.0"/>
+  <text class="tick" x="689.0" y="578.0" text-anchor="middle">1 kHz</text>
+  <line class="grid" x1="793.3" y1="135.0" x2="793.3" y2="555.0"/>
+  <text class="tick" x="793.3" y="578.0" text-anchor="middle">2 kHz</text>
+  <line class="grid" x1="931.3" y1="135.0" x2="931.3" y2="555.0"/>
+  <text class="tick" x="931.3" y="578.0" text-anchor="middle">5 kHz</text>
+  <line class="grid" x1="1035.6" y1="135.0" x2="1035.6" y2="555.0"/>
+  <text class="tick" x="1035.6" y="578.0" text-anchor="middle">10 kHz</text>
+  <line class="grid" x1="1140.0" y1="135.0" x2="1140.0" y2="555.0"/>
+  <text class="tick" x="1140.0" y="578.0" text-anchor="middle">20 kHz</text>
+  <line class="axis" x1="100.0" y1="555.0" x2="1140.0" y2="555.0"/>
+  <line class="axis" x1="100.0" y1="135.0" x2="100.0" y2="555.0"/>
+  <text class="tick" x="620.0" y="605.0" text-anchor="middle">Frequency</text>
+  <text class="tick" x="48" y="345" text-anchor="middle" transform="rotate(-90 48 345)">Relative magnitude (dB)</text>
+  <polyline fill="none" stroke="#EAC435" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="100.0,380.0 128.9,349.1 157.8,318.8 186.7,294.8 215.6,265.7 244.4,242.9 273.3,227.2 302.2,214.3 331.1,204.4 360.0,195.7 388.9,192.2 417.8,188.7 446.7,190.4 475.6,196.3 504.4,178.2 533.3,185.8 562.2,189.3 591.1,182.3 620.0,182.8 648.9,185.8 677.8,200.9 706.7,199.2 735.6,217.3 764.4,194.5 793.3,209.1 822.2,224.3 851.1,222.5 880.0,231.8 908.9,239.4 937.8,276.2 966.7,353.2 995.6,309.4 1024.4,360.8 1053.3,388.2 1082.2,475.7 1111.1,479.2 1140.0,455.8"/>
+  <polyline fill="none" stroke="#B7D5D4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 4" points="100.0,377.1 128.9,346.8 157.8,316.4 186.7,293.1 215.6,264.5 244.4,241.8 273.3,226.0 302.2,213.8 331.1,204.4 360.0,196.3 388.9,192.2 417.8,188.7 446.7,189.8 475.6,195.7 504.4,177.6 533.3,185.2 562.2,188.1 591.1,181.7 620.0,182.3 648.9,184.6 677.8,199.2 706.7,199.8 735.6,219.0 764.4,197.4 793.3,221.3 822.2,221.9 851.1,242.9 880.0,253.4 908.9,255.8 937.8,286.1 966.7,331.0 995.6,318.2 1024.4,423.8 1053.3,400.4 1082.2,446.5 1111.1,478.0 1140.0,464.6"/>
+  <polyline fill="none" stroke="#CEA0AE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4" points="100.0,386.4 128.9,352.6 157.8,321.7 186.7,297.8 215.6,269.2 244.4,246.4 273.3,230.7 302.2,218.4 331.1,208.5 360.0,199.2 388.9,195.1 417.8,191.6 446.7,192.8 475.6,198.6 504.4,179.9 533.3,188.1 562.2,191.0 591.1,183.4 620.0,184.0 648.9,187.5 677.8,202.1 706.7,198.6 735.6,219.0 764.4,199.8 793.3,217.8 822.2,216.7 851.1,232.4 880.0,244.7 908.9,278.5 937.8,279.7 966.7,369.5 995.6,302.4 1024.4,375.9 1053.3,391.1 1082.2,470.4 1111.1,471.0 1140.0,483.8"/>
+  <polyline fill="none" stroke="#FB4D3D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="100.0,454.1 128.9,402.8 157.8,357.8 186.7,310.6 215.6,283.8 244.4,247.6 273.3,212.0 302.2,189.8 331.1,171.2 360.0,157.8 388.9,157.2 417.8,160.1 446.7,168.3 475.6,172.3 504.4,178.8 533.3,188.7 562.2,191.6 591.1,201.5 620.0,203.3 648.9,214.3 677.8,215.5 706.7,194.5 735.6,214.3 764.4,205.6 793.3,188.1 822.2,190.4 851.1,195.1 880.0,158.9 908.9,188.7 937.8,205.6 966.7,212.0 995.6,366.0 1024.4,328.1 1053.3,366.6 1082.2,345.0 1111.1,433.7 1140.0,422.6"/>
+  <polyline fill="none" stroke="#87A9DF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 4" points="100.0,438.3 128.9,391.7 157.8,352.0 186.7,308.3 215.6,282.0 244.4,245.8 273.3,210.3 302.2,187.5 331.1,168.3 360.0,154.8 388.9,154.3 417.8,156.6 446.7,165.3 475.6,168.8 504.4,175.8 533.3,185.2 562.2,186.9 591.1,198.6 620.0,198.0 648.9,213.8 677.8,214.3 706.7,199.2 735.6,224.8 764.4,214.3 793.3,203.8 822.2,206.2 851.1,213.8 880.0,199.2 908.9,193.3 937.8,268.6 966.7,303.0 995.6,336.3 1024.4,373.6 1053.3,387.6 1082.2,398.1 1111.1,530.5 1140.0,504.3"/>
+  <polyline fill="none" stroke="#F2A65A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4" points="100.0,434.8 128.9,393.4 157.8,354.3 186.7,310.6 215.6,283.2 244.4,248.2 273.3,212.0 302.2,189.8 331.1,171.2 360.0,157.8 388.9,157.2 417.8,160.1 446.7,168.3 475.6,172.3 504.4,179.3 533.3,188.7 562.2,191.0 591.1,202.1 620.0,201.5 648.9,215.5 677.8,216.1 706.7,196.3 735.6,217.3 764.4,210.8 793.3,192.8 822.2,198.0 851.1,207.9 880.0,170.6 908.9,198.0 937.8,227.8 966.7,254.6 995.6,360.8 1024.4,350.3 1053.3,368.3 1082.2,410.3 1111.1,476.8 1140.0,496.1"/>
+  <text class="heading" x="100" y="635">2x12 IRs</text>
+  <text class="heading" x="625" y="635">4x12 IRs</text>
+  <line x1="100" y1="682" x2="142" y2="682" stroke="#EAC435" stroke-width="3"/>
+  <text class="legend" x="155" y="687">Bright</text>
+  <line x1="100" y1="709" x2="142" y2="709" stroke="#B7D5D4" stroke-width="3" stroke-dasharray="8 4"/>
+  <text class="legend" x="155" y="714">Dark</text>
+  <line x1="100" y1="736" x2="142" y2="736" stroke="#CEA0AE" stroke-width="3" stroke-dasharray="2 4"/>
+  <text class="legend" x="155" y="741">Medium</text>
+  <line x1="625" y1="682" x2="667" y2="682" stroke="#FB4D3D" stroke-width="3"/>
+  <text class="legend" x="680" y="687">Bright</text>
+  <line x1="625" y1="709" x2="667" y2="709" stroke="#87A9DF" stroke-width="3" stroke-dasharray="8 4"/>
+  <text class="legend" x="680" y="714">Dark</text>
+  <line x1="625" y1="736" x2="667" y2="736" stroke="#F2A65A" stroke-width="3" stroke-dasharray="2 4"/>
+  <text class="legend" x="680" y="741">Medium</text>
+  <text class="note" x="100" y="765">Method: 65,536-point zero-padded FFT with 1/12-octave power smoothing, from the bundled 44.1 kHz mono IR WAVs.</text>
+  <text class="note" x="100" y="787">Each IR is independently normalized to its smoothed 1 kHz magnitude; curves show tonal shape, not relative loudness.</text>
+  <text class="note" x="100" y="809">Cabinet-only response; excludes the plugin EQ, distortion, compression, and output stage. High-frequency detail near Nyquist is source-limited.</text>
+</svg>

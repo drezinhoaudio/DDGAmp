@@ -75,10 +75,8 @@
     <text class="band-heading" x="52" y="322">LOW</text>
     <text class="accent" x="52" y="347">LPF &lt; 80 Hz</text>
     <line class="divider" x1="52" y1="360" x2="283" y2="360"/>
-    <text class="body" x="52" y="385">Tube saturation: 8x</text>
-    <text class="body" x="52" y="409">85% wet mix</text>
-    <text class="body" x="52" y="433">2 ms delay</text>
-    <text class="small" x="52" y="461">One -6 dB repeat, no feedback</text>
+    <text class="body" x="52" y="385">Tube saturation: 4x</text>
+    <text class="body" x="52" y="409">50% wet mix</text>
 
     <rect class="panel band-lowmid" x="345" y="290" width="275" height="202" rx="13"/>
     <text class="band-heading" x="367" y="322">LOW-MID</text>
@@ -100,12 +98,10 @@
 
     <rect class="panel band-high" x="975" y="290" width="275" height="202" rx="13"/>
     <text class="band-heading" x="997" y="322">HIGH</text>
-    <text class="accent" x="997" y="347">HPF &gt;= 12 kHz</text>
+    <text class="accent" x="997" y="347">HPF &gt;= 9 kHz</text>
     <line class="divider" x1="997" y1="360" x2="1228" y2="360"/>
-    <text class="body" x="997" y="385">Tube saturation: 12x</text>
-    <text class="body" x="997" y="409">100% wet mix</text>
-    <text class="body" x="997" y="433">5 ms delay</text>
-    <text class="small" x="997" y="461">One -6 dB repeat, no feedback</text>
+    <text class="body" x="997" y="385">Tube saturation: 4x</text>
+    <text class="body" x="997" y="409">50% wet mix</text>
 
     <path class="wire" d="M167 492 V535"/>
     <path class="wire" d="M482 492 V535"/>

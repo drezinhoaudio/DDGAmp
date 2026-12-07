@@ -42,13 +42,12 @@
   <text class="label" x="65" y="698">ASYMMETRIC TUBE CURVE</text>
   <text class="formula" x="65" y="728">q = tanh(d*x)                         Tube(x, d) = q + 0.1*q^2</text>
   <text class="formula" x="65" y="755">Small-signal: Tube(x,d) ~= d*x + 0.1*d^2*x^2 - (d^3/3)*x^3 + ...</text>
-  <text class="body" x="65" y="785">Input-comp drive d=1.15; Low d=8 with 85% wet; High d=12 with 100% wet.</text>
-  <text class="formula" x="65" y="818">Low(x) = 0.15*x + 0.85*Tube(x, 8)       High(x) = Tube(x, 12)</text>
+  <text class="body" x="65" y="785">Input-comp drive d=1.15; Low / High both use d=4 with 50% wet.</text>
+  <text class="formula" x="65" y="818">Low(x) = 0.5*x + 0.5*Tube(x, 4)         High(x) = 0.5*x + 0.5*Tube(x, 4)</text>
   <line class="divider" x1="65" y1="840" x2="1535" y2="840"/>
-  <text class="label" x="65" y="870">ONE REPEAT, NO FEEDBACK</text>
-  <text class="formula" x="65" y="900">y[n] = x[n] + 0.5*x[n-D]       D = round(Fs * delay_ms / 1000)</text>
-  <text class="formula" x="65" y="928">|H(f)| = |1 + 0.5*exp(-j*2*pi*f*D/Fs)|    Low delay=2 ms; High delay=5 ms</text>
-  <text class="note" x="65" y="950">The squared term creates even harmonics; odd powers create odd harmonics.</text>
+  <text class="label" x="65" y="870">OUTER-BAND DELAYS</text>
+  <text class="formula" x="65" y="900">Low: no delay or repeat                  High: no delay or repeat</text>
+  <text class="note" x="65" y="928">The squared term creates even harmonics; odd powers create odd harmonics.</text>
 
   <rect class="panel" x="35" y="980" width="1530" height="410" rx="14"/>
   <text class="heading" x="65" y="1020">3. Mid-band distortion and power compensation</text>

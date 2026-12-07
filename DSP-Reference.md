@@ -1,7 +1,7 @@
 # DDG Amp DSP formula reference
 
 This note records the equations and fixed DSP settings implemented in
-`Source/PluginProcessor.cpp`. The [signal path](./SignalPath.svg) shows their
+the DSP. The [signal path](./SignalPath.svg) shows their
 order in the plugin. View the [DSP formula sheet image](./DSP-Formulas.svg)
 for a visual summary. Frequencies are nominal filter settings, not
 brick-wall boundaries.
@@ -54,12 +54,12 @@ q = tanh(d * x)
 Tube(x, d) = q + 0.1 * q^2
 ```
 
-After the input compressor it uses `d = 1.15`. The low band uses `d = 8` and
-an 85% wet mix; the high band uses `d = 12` and is fully wet:
+After the input compressor it uses `d = 1.15`. Both outer bands use `d = 4`
+and a 50% wet mix:
 
 ```text
-Low(x)  = 0.15*x + 0.85*Tube(x, 8)
-High(x) = Tube(x, 12)
+Low(x)  = 0.5*x + 0.5*Tube(x, 4)
+High(x) = 0.5*x + 0.5*Tube(x, 4)
 ```
 
 The input is split into parallel paths using second-order state-variable
@@ -70,19 +70,10 @@ filters with resonance `0.707`:
 | Low | Low-pass | 80 Hz |
 | Low-mid | High-pass, then low-pass | 80 Hz, 300 Hz |
 | High-mid | High-pass | 300 Hz |
-| High | High-pass | 12 kHz |
+| High | High-pass | 9 kHz |
 
-These are overlapping filter responses, not hard frequency gates. The low and
-high paths each add one delayed repeat at half amplitude, with no feedback:
-
-```text
-y[n] = x[n] + 0.5*x[n-D]
-D = round(Fs * delay_ms / 1000)
-```
-
-The low repeat is 2 ms and the high repeat is 5 ms. This direct-plus-repeat
-combination has transfer magnitude `|1 + 0.5*exp(-j*2*pi*f*D/Fs)|`; it ripples
-with frequency but does not have perfectly silent notches.
+These are overlapping filter responses, not hard frequency gates. Neither
+outer band adds a delay or repeat.
 
 ## Switchable mid-band distortion
 
