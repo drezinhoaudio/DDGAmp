@@ -1,4 +1,4 @@
-# DDG Amp Offline Test Report
+# DDG Amp Test Report
 
 ## Scope and method
 
