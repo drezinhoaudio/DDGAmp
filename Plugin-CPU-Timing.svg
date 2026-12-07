@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img"><title>Direct processBlock callback time</title><desc>Average and 95th percentile callback time as percentage of buffer budget for seven buffer sizes.</desc><style>text{font-family:Segoe UI,Arial,sans-serif}.grid{stroke:#D9E0E5;stroke-width:1}.axis{stroke:#63727B;stroke-width:1.4}.series{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}</style><rect width="100%" height="100%" fill="#fff"/><text x="560" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#345995" text-anchor="middle" font-weight="normal">Direct processBlock callback time</text>
+<text x="560" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#63727B" text-anchor="middle" font-weight="normal">Stereo, cabinet enabled; average and P95 as percentage of each buffer-time budget</text>
+<line class="grid" x1="105" y1="525" x2="1045" y2="525"/>
+<text x="92" y="530" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">0%</text>
+<line class="grid" x1="105" y1="441" x2="1045" y2="441"/>
+<text x="92" y="446" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">5%</text>
+<line class="grid" x1="105" y1="357" x2="1045" y2="357"/>
+<text x="92" y="362" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">10%</text>
+<line class="grid" x1="105" y1="273" x2="1045" y2="273"/>
+<text x="92" y="278" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">15%</text>
+<line class="grid" x1="105" y1="189" x2="1045" y2="189"/>
+<text x="92" y="194" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">20%</text>
+<line class="grid" x1="105" y1="105" x2="1045" y2="105"/>
+<text x="92" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">25%</text>
+<line class="grid" x1="105" y1="105" x2="105" y2="525"/>
+<text x="105" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">32</text>
+<line class="grid" x1="261.67" y1="105" x2="261.67" y2="525"/>
+<text x="261.67" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">64</text>
+<line class="grid" x1="418.33" y1="105" x2="418.33" y2="525"/>
+<text x="418.33" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">128</text>
+<line class="grid" x1="575" y1="105" x2="575" y2="525"/>
+<text x="575" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">256</text>
+<line class="grid" x1="731.67" y1="105" x2="731.67" y2="525"/>
+<text x="731.67" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">512</text>
+<line class="grid" x1="888.33" y1="105" x2="888.33" y2="525"/>
+<text x="888.33" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1024</text>
+<line class="grid" x1="1045" y1="105" x2="1045" y2="525"/>
+<text x="1045" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">2048</text>
+<line class="axis" x1="105" y1="525" x2="1045" y2="525"/><line class="axis" x1="105" y1="105" x2="105" y2="525"/>
+<text x="575" y="578" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle" font-weight="normal">Buffer size (samples)</text>
+<text transform="translate(45 315) rotate(-90)" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle">Callback budget used</text>
+<circle cx="105" cy="268.8" r="4.5" fill="#345995"/><circle cx="105" cy="32.07" r="4.5" fill="#FB4D3D"/>
+<circle cx="261.67" cy="307.44" r="4.5" fill="#345995"/><circle cx="261.67" cy="153.45" r="4.5" fill="#FB4D3D"/>
+<circle cx="418.33" cy="360.21" r="4.5" fill="#345995"/><circle cx="418.33" cy="277.34" r="4.5" fill="#FB4D3D"/>
+<circle cx="575" cy="440.76" r="4.5" fill="#345995"/><circle cx="575" cy="359.84" r="4.5" fill="#FB4D3D"/>
+<circle cx="731.67" cy="422.32" r="4.5" fill="#345995"/><circle cx="731.67" cy="370.02" r="4.5" fill="#FB4D3D"/>
+<circle cx="888.33" cy="431.96" r="4.5" fill="#345995"/><circle cx="888.33" cy="375.52" r="4.5" fill="#FB4D3D"/>
+<circle cx="1045" cy="434.15" r="4.5" fill="#345995"/><circle cx="1045" cy="384.89" r="4.5" fill="#FB4D3D"/>
+<polyline class="series" stroke="#345995" points="105,268.8 261.67,307.44 418.33,360.21 575,440.76 731.67,422.32 888.33,431.96 1045,434.15"/><polyline class="series" stroke="#FB4D3D" points="105,32.07 261.67,153.45 418.33,277.34 575,359.84 731.67,370.02 888.33,375.52 1045,384.89"/>
+<line x1="770" y1="93" x2="800" y2="93" stroke="#345995" stroke-width="3"/><text x="807" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#263238" text-anchor="start" font-weight="normal">Average</text>
+<line x1="890" y1="93" x2="920" y2="93" stroke="#FB4D3D" stroke-width="3"/><text x="927" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#263238" text-anchor="start" font-weight="normal">P95</text>
+<text x="560" y="620" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">Single-run machine-local timing; excludes the DAW, wrapper, editor, and system load.</text></svg>

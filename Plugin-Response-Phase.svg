@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="800" viewBox="0 0 1120 800" role="img"><title>Measured frequency and phase response</title><desc>Output gain and wrapped phase at 18 frequencies from 20 Hz to 20 kHz.</desc><style>text{font-family:Segoe UI,Arial,sans-serif}.grid{stroke:#D9E0E5;stroke-width:1}.axis{stroke:#63727B;stroke-width:1.4}.series{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}</style><rect width="100%" height="100%" fill="#fff"/><text x="560" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#345995" text-anchor="middle" font-weight="bold">Measured frequency and phase response</text>
+<text x="560" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#63727B" text-anchor="middle" font-weight="normal">44.1 kHz, mono, 4x12 Medium cabinet enabled; complete processing path</text>
+<line class="grid" x1="110" y1="340" x2="1050" y2="340"/>
+<text x="98" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-30</text>
+<line class="grid" x1="110" y1="293" x2="1050" y2="293"/>
+<text x="98" y="298" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-20</text>
+<line class="grid" x1="110" y1="246" x2="1050" y2="246"/>
+<text x="98" y="251" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-10</text>
+<line class="grid" x1="110" y1="199" x2="1050" y2="199"/>
+<text x="98" y="204" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">0</text>
+<line class="grid" x1="110" y1="152" x2="1050" y2="152"/>
+<text x="98" y="157" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">10</text>
+<line class="grid" x1="110" y1="105" x2="1050" y2="105"/>
+<text x="98" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">20</text>
+<line class="grid" x1="110" y1="105" x2="110" y2="340"/>
+<text x="110" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">20</text>
+<line class="grid" x1="329.01" y1="105" x2="329.01" y2="340"/>
+<text x="329.01" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">100</text>
+<line class="grid" x1="642.34" y1="105" x2="642.34" y2="340"/>
+<text x="642.34" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1k</text>
+<line class="grid" x1="955.68" y1="105" x2="955.68" y2="340"/>
+<text x="955.68" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">10k</text>
+<line class="grid" x1="1050" y1="105" x2="1050" y2="340"/>
+<text x="1050" y="363" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">20k</text>
+<line class="axis" x1="110" y1="340" x2="1050" y2="340"/><line class="axis" x1="110" y1="105" x2="110" y2="340"/>
+<text x="580" y="393" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle" font-weight="normal">Frequency (Hz)</text>
+<text transform="translate(52 222.5) rotate(-90)" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle">Output gain relative to input (dB)</text>
+<circle cx="110" cy="324.96" r="4.3" fill="#345995"/>
+<circle cx="165.18" cy="255.4" r="4.3" fill="#345995"/>
+<circle cx="204.32" cy="215.92" r="4.3" fill="#345995"/>
+<circle cx="259.5" cy="161.4" r="4.3" fill="#345995"/>
+<circle cx="298.65" cy="151.53" r="4.3" fill="#345995"/>
+<circle cx="329.01" cy="155.76" r="4.3" fill="#345995"/>
+<circle cx="423.33" cy="181.61" r="4.3" fill="#345995"/>
+<circle cx="478.51" cy="244.59" r="4.3" fill="#345995"/>
+<circle cx="548.02" cy="190.07" r="4.3" fill="#345995"/>
+<circle cx="642.34" cy="167.04" r="4.3" fill="#345995"/>
+<circle cx="736.67" cy="142.13" r="4.3" fill="#345995"/>
+<circle cx="830.99" cy="125.21" r="4.3" fill="#345995"/>
+<circle cx="925.31" cy="223.91" r="4.3" fill="#345995"/>
+<circle cx="941.34" cy="211.22" r="4.3" fill="#345995"/>
+<circle cx="955.68" cy="224.85" r="4.3" fill="#345995"/>
+<circle cx="980.49" cy="194.3" r="4.3" fill="#345995"/>
+<circle cx="1019.63" cy="267.15" r="4.3" fill="#345995"/>
+<circle cx="1050" cy="296.29" r="4.3" fill="#345995"/>
+<polyline class="series" stroke="#345995" points="110,324.96 165.18,255.4 204.32,215.92 259.5,161.4 298.65,151.53 329.01,155.76 423.33,181.61 478.51,244.59 548.02,190.07 642.34,167.04 736.67,142.13 830.99,125.21 925.31,223.91 941.34,211.22 955.68,224.85 980.49,194.3 1019.63,267.15 1050,296.29"/>
+<line class="grid" x1="110" y1="665" x2="1050" y2="665"/>
+<text x="98" y="670" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-180</text>
+<line class="grid" x1="110" y1="625.83" x2="1050" y2="625.83"/>
+<text x="98" y="630.83" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-120</text>
+<line class="grid" x1="110" y1="586.67" x2="1050" y2="586.67"/>
+<text x="98" y="591.67" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-60</text>
+<line class="grid" x1="110" y1="547.5" x2="1050" y2="547.5"/>
+<text x="98" y="552.5" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">0</text>
+<line class="grid" x1="110" y1="508.33" x2="1050" y2="508.33"/>
+<text x="98" y="513.33" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">60</text>
+<line class="grid" x1="110" y1="469.17" x2="1050" y2="469.17"/>
+<text x="98" y="474.17" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">120</text>
+<line class="grid" x1="110" y1="430" x2="1050" y2="430"/>
+<text x="98" y="435" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">180</text>
+<line class="grid" x1="110" y1="430" x2="110" y2="665"/>
+<text x="110" y="688" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">20</text>
+<line class="grid" x1="329.01" y1="430" x2="329.01" y2="665"/>
+<text x="329.01" y="688" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">100</text>
+<line class="grid" x1="642.34" y1="430" x2="642.34" y2="665"/>
+<text x="642.34" y="688" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1k</text>
+<line class="grid" x1="955.68" y1="430" x2="955.68" y2="665"/>
+<text x="955.68" y="688" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">10k</text>
+<line class="grid" x1="1050" y1="430" x2="1050" y2="665"/>
+<text x="1050" y="688" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">20k</text>
+<line class="axis" x1="110" y1="665" x2="1050" y2="665"/><line class="axis" x1="110" y1="430" x2="110" y2="665"/>
+<text x="580" y="718" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle" font-weight="normal">Frequency (Hz)</text>
+<text transform="translate(52 547.5) rotate(-90)" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle">Input-to-output phase (degrees, wrapped +/-180)</text>
+<circle cx="110" cy="443.97" r="4.3" fill="#FB4D3D"/>
+<circle cx="165.18" cy="480.59" r="4.3" fill="#FB4D3D"/>
+<circle cx="204.32" cy="510.29" r="4.3" fill="#FB4D3D"/>
+<circle cx="259.5" cy="556.38" r="4.3" fill="#FB4D3D"/>
+<circle cx="298.65" cy="602.27" r="4.3" fill="#FB4D3D"/>
+<circle cx="329.01" cy="630.21" r="4.3" fill="#FB4D3D"/>
+<circle cx="423.33" cy="437.31" r="4.3" fill="#FB4D3D"/>
+<circle cx="478.51" cy="430.78" r="4.3" fill="#FB4D3D"/>
+<circle cx="548.02" cy="642.48" r="4.3" fill="#FB4D3D"/>
+<circle cx="642.34" cy="643.07" r="4.3" fill="#FB4D3D"/>
+<circle cx="736.67" cy="663.96" r="4.3" fill="#FB4D3D"/>
+<circle cx="830.99" cy="505.27" r="4.3" fill="#FB4D3D"/>
+<circle cx="925.31" cy="587.84" r="4.3" fill="#FB4D3D"/>
+<circle cx="941.34" cy="615.98" r="4.3" fill="#FB4D3D"/>
+<circle cx="955.68" cy="663.69" r="4.3" fill="#FB4D3D"/>
+<circle cx="980.49" cy="480.98" r="4.3" fill="#FB4D3D"/>
+<circle cx="1019.63" cy="481.9" r="4.3" fill="#FB4D3D"/>
+<circle cx="1050" cy="498.22" r="4.3" fill="#FB4D3D"/>
+<text x="560" y="785" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">Gain includes fixed saturation/compression and the selected cabinet IR; it is not an isolated EQ curve.</text></svg>

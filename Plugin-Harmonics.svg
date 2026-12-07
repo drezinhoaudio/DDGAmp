@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img"><title>Measured saturation spectrum</title><desc>Exact-bin DFT showing the fundamental and measured second through sixth harmonics; aliased components are highlighted red.</desc><style>text{font-family:Segoe UI,Arial,sans-serif}.axis{stroke:#63727B;stroke-width:1.4}.grid{stroke:#D9E0E5;stroke-width:1}.series{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.dash{stroke-dasharray:7 6}</style><rect width="100%" height="100%" fill="#FFFFFF"/><text x="560" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#345995" text-anchor="middle" font-weight="bold">Measured saturation spectrum</text>
+<text x="560" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#63727B" text-anchor="middle" font-weight="normal">10,026.4 Hz input tone; 65,536-sample DFT; levels relative to fundamental</text>
+<line class="grid" x1="100" y1="535" x2="1050" y2="535"/>
+<text x="88" y="540" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-80</text>
+<line class="grid" x1="100" y1="427.5" x2="1050" y2="427.5"/>
+<text x="88" y="432.5" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-60</text>
+<line class="grid" x1="100" y1="320" x2="1050" y2="320"/>
+<text x="88" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-40</text>
+<line class="grid" x1="100" y1="212.5" x2="1050" y2="212.5"/>
+<text x="88" y="217.5" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-20</text>
+<line class="grid" x1="100" y1="105" x2="1050" y2="105"/>
+<text x="88" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">0</text>
+<line class="grid" x1="100" y1="105" x2="100" y2="535"/>
+<text x="100" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">0</text>
+<line class="grid" x1="315.42" y1="105" x2="315.42" y2="535"/>
+<text x="315.42" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">5k</text>
+<line class="grid" x1="530.84" y1="105" x2="530.84" y2="535"/>
+<text x="530.84" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">10k</text>
+<line class="grid" x1="746.26" y1="105" x2="746.26" y2="535"/>
+<text x="746.26" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">15k</text>
+<line class="grid" x1="961.68" y1="105" x2="961.68" y2="535"/>
+<text x="961.68" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">20k</text>
+<line class="axis" x1="100" y1="535" x2="1050" y2="535"/><line class="axis" x1="100" y1="105" x2="100" y2="535"/>
+<text x="575" y="588" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle" font-weight="normal">Measured output frequency (Hz)</text>
+<text transform="translate(42 320) rotate(-90)" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle">Level (dBc)</text>
+<line x1="531.98" y1="535" x2="531.98" y2="105" stroke="#EAC435" stroke-width="8"/><circle cx="531.98" cy="105" r="5" fill="#EAC435"/>
+<text x="531.98" y="123" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#EAC435" text-anchor="middle" font-weight="bold">Fundamental 0 dBc</text>
+<line x1="963.95" y1="535" x2="963.95" y2="294.74" stroke="#345995" stroke-width="8"/><circle cx="963.95" cy="294.74" r="5" fill="#345995"/>
+<text x="963.95" y="265" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#345995" text-anchor="middle" font-weight="bold">H2 -35.3 dBc</text>
+<line x1="704.07" y1="535" x2="704.07" y2="256.04" stroke="#FB4D3D" stroke-width="8"/><circle cx="704.07" cy="256.04" r="5" fill="#FB4D3D"/>
+<text x="704.07" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#FB4D3D" text-anchor="middle" font-weight="bold">H3 -28.1 dBc</text>
+<line x1="272.09" y1="535" x2="272.09" y2="389.34" stroke="#FB4D3D" stroke-width="8"/><circle cx="272.09" cy="389.34" r="5" fill="#FB4D3D"/>
+<text x="272.09" y="359" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#FB4D3D" text-anchor="middle" font-weight="bold">H4 -52.9 dBc</text>
+<line x1="359.88" y1="535" x2="359.88" y2="370.53" stroke="#FB4D3D" stroke-width="8"/><circle cx="359.88" cy="370.53" r="5" fill="#FB4D3D"/>
+<text x="359.88" y="359" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#FB4D3D" text-anchor="middle" font-weight="bold">H5 -49.4 dBc</text>
+<line x1="791.86" y1="535" x2="791.86" y2="483.94" stroke="#FB4D3D" stroke-width="8"/><circle cx="791.86" cy="483.94" r="5" fill="#FB4D3D"/>
+<text x="791.86" y="454" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#FB4D3D" text-anchor="middle" font-weight="bold">H6 -70.5 dBc</text>
+<text x="560" y="620" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">Red stems are harmonics above Nyquist folded back into the measured band.</text></svg>

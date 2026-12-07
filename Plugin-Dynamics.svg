@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img"><title>Compressor attack and release envelope</title><desc>Output/input gain from 10 ms RMS windows during a low-high-low 1 kHz sine level step.</desc><style>text{font-family:Segoe UI,Arial,sans-serif}</style><rect width="100%" height="100%" fill="#fff"/><text x="560" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#345995" text-anchor="middle" font-weight="bold">Compressor attack and release envelope</text>
+<text x="560" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#63727B" text-anchor="middle" font-weight="normal">Measured output/input RMS gain in successive 10 ms windows</text>
+<line stroke="#D9E0E5" x1="105" y1="525" x2="1045" y2="525"/>
+<text x="92" y="530" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">-2</text>
+<line stroke="#D9E0E5" x1="105" y1="455" x2="1045" y2="455"/>
+<text x="92" y="460" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">0</text>
+<line stroke="#D9E0E5" x1="105" y1="385" x2="1045" y2="385"/>
+<text x="92" y="390" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">2</text>
+<line stroke="#D9E0E5" x1="105" y1="315" x2="1045" y2="315"/>
+<text x="92" y="320" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">4</text>
+<line stroke="#D9E0E5" x1="105" y1="245" x2="1045" y2="245"/>
+<text x="92" y="250" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">6</text>
+<line stroke="#D9E0E5" x1="105" y1="175" x2="1045" y2="175"/>
+<text x="92" y="180" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">8</text>
+<line stroke="#D9E0E5" x1="105" y1="105" x2="1045" y2="105"/>
+<text x="92" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="end" font-weight="normal">10</text>
+<line stroke="#D9E0E5" x1="105" y1="105" x2="105" y2="525"/>
+<text x="105" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">0.2</text>
+<line stroke="#D9E0E5" x1="249.62" y1="105" x2="249.62" y2="525"/>
+<text x="249.62" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">0.4</text>
+<line stroke="#D9E0E5" x1="394.23" y1="105" x2="394.23" y2="525"/>
+<text x="394.23" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">0.6</text>
+<line stroke="#D9E0E5" x1="538.85" y1="105" x2="538.85" y2="525"/>
+<text x="538.85" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">0.8</text>
+<line stroke="#D9E0E5" x1="683.46" y1="105" x2="683.46" y2="525"/>
+<text x="683.46" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1.0</text>
+<line stroke="#D9E0E5" x1="828.08" y1="105" x2="828.08" y2="525"/>
+<text x="828.08" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1.2</text>
+<line stroke="#D9E0E5" x1="972.69" y1="105" x2="972.69" y2="525"/>
+<text x="972.69" y="548" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">1.4</text>
+<line stroke="#63727B" stroke-width="1.4" x1="105" y1="525" x2="1045" y2="525"/><line stroke="#63727B" stroke-width="1.4" x1="105" y1="105" x2="105" y2="525"/>
+<text x="575" y="578" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle" font-weight="normal">Time (s)</text>
+<text transform="translate(45 315) rotate(-90)" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#263238" text-anchor="middle">Output/input gain (dB)</text>
+<line stroke="#CEA0AE" stroke-width="2" stroke-dasharray="7 6" x1="285.77" y1="105" x2="285.77" y2="525"/>
+<text x="290.77" y="122" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#CEA0AE" text-anchor="start" font-weight="bold">High-level step begins</text>
+<line stroke="#CEA0AE" stroke-width="2" stroke-dasharray="7 6" x1="647.31" y1="105" x2="647.31" y2="525"/>
+<text x="652.31" y="122" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#CEA0AE" text-anchor="start" font-weight="bold">Low-level step begins</text>
+<polyline fill="none" stroke="#345995" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="108.62,207.31 115.85,209.58 123.08,211.4 130.31,212.84 137.54,213.96 144.77,214.83 152,215.53 159.23,216.06 166.46,216.48 173.69,216.79 180.92,217 188.15,217.18 195.38,217.28 202.62,217.35 209.85,217.39 217.08,217.39 224.31,217.39 231.54,217.35 238.77,217.35 246,217.32 253.23,217.25 260.46,217.21 267.69,217.18 274.92,217.14 282.15,217.07 296.62,379.23 303.85,450.49 311.08,480.27 318.31,493.75 325.54,499.7 332.77,501.87 340,502.15 347.23,501.45 354.46,500.22 361.69,498.65 368.92,497 376.15,495.29 383.38,493.64 390.62,492.07 397.85,490.56 405.08,489.13 412.31,487.83 419.54,486.57 426.77,485.45 434,484.37 441.23,483.39 448.46,482.48 455.69,481.64 462.92,480.87 470.15,480.17 477.38,479.5 484.62,478.91 491.85,478.35 499.08,477.86 506.31,477.37 513.54,476.95 520.77,476.53 528,476.14 535.23,475.79 542.46,475.48 549.69,475.16 556.92,474.88 564.15,474.64 571.38,474.36 578.62,474.15 585.85,473.94 593.08,473.73 600.31,473.55 607.54,473.34 614.77,473.2 622,473.03 629.23,472.89 636.46,472.75 643.69,472.61 658.15,224.04 665.38,218.16 672.62,218.33 679.85,218.37 687.08,218.33 694.31,218.33 701.54,218.3 708.77,218.26 716,218.26 723.23,218.23 730.46,218.23 737.69,218.19 744.92,218.19 752.15,218.19 759.38,218.16 766.62,218.16 773.85,218.16 781.08,218.16 788.31,218.16 795.54,218.16 802.77,218.16 810,218.16 817.23,218.16 824.46,218.16 831.69,218.16 838.92,218.16 846.15,218.16 853.38,218.16 860.62,218.16 867.85,218.16 875.08,218.16 882.31,218.16 889.54,218.16 896.77,218.16 904,218.16 911.23,218.16 918.46,218.16 925.69,218.16 932.92,218.16 940.15,218.16 947.38,218.16 954.62,218.16 961.85,218.16 969.08,218.16 976.31,218.16 983.54,218.16 990.77,218.16 998,218.16 1005.23,218.16 1012.46,218.16 1019.69,218.16 1026.92,218.16 1034.15,218.16 1041.38,218.16"/>
+<text x="560" y="620" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#63727B" text-anchor="middle" font-weight="normal">Cabinet and switchable mid-band distortion off; startup and step-straddling windows omitted.</text></svg>
