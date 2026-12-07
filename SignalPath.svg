@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1060" viewBox="0 0 1280 1060" role="img" aria-labelledby="title description">
+  <title id="title">DDG Amp signal path</title>
+  <desc id="description">Input gain and compression feed four parallel frequency bands. The bands sum into glue compression followed by 6 dB makeup gain, a pre-EQ shelf, post EQ, cabinet convolution with automatic bypass level matching, DC blocking, output gain and a sample clamp. A 50 millisecond host-bypass crossfade blends the processed signal with dry input.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#91a2b8"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#5dd6c0"/>
+    </marker>
+    <style>
+      .bg { fill: #10151d; }
+      .panel { fill: #1a222e; stroke: #344153; stroke-width: 1.5; }
+      .node { fill: #202a38; stroke: #45566d; stroke-width: 1.5; }
+      .band-low { fill: #1a292b; stroke: #5dd6c0; }
+      .band-lowmid { fill: #292532; stroke: #ba8df2; }
+      .band-highmid { fill: #302925; stroke: #f0ad70; }
+      .band-high { fill: #292634; stroke: #9c9ae8; }
+      .title { fill: #f1f5fa; font: 700 28px "Segoe UI", sans-serif; letter-spacing: 0.4px; }
+      .subtitle { fill: #aab6c7; font: 14px "Segoe UI", sans-serif; }
+      .heading { fill: #f1f5fa; font: 700 16px "Segoe UI", sans-serif; }
+      .band-heading { fill: #f1f5fa; font: 700 17px "Segoe UI", sans-serif; }
+      .body { fill: #c4cfdd; font: 13px "Segoe UI", sans-serif; }
+      .small { fill: #91a2b8; font: 12px "Segoe UI", sans-serif; }
+      .accent { fill: #5dd6c0; font: 700 11px "Segoe UI", sans-serif; letter-spacing: 1px; }
+      .wire { fill: none; stroke: #91a2b8; stroke-width: 2; marker-end: url(#arrow); }
+      .branch { fill: none; stroke: #526176; stroke-width: 2; }
+      .dry-wire { fill: none; stroke: #91a2b8; stroke-width: 2; stroke-dasharray: 8 7; marker-end: url(#arrow); }
+      .merge { fill: none; stroke: #5dd6c0; stroke-width: 2.5; marker-end: url(#arrow-teal); }
+      .divider { stroke: #344153; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1280" height="1060"/>
+  <text class="title" x="40" y="48">DDG Amp</text>
+  <text class="subtitle" x="40" y="76">Signal flow | parallel four-band distortion and cabinet simulation</text>
+
+  <g aria-label="Input processing">
+    <rect class="node" x="40" y="120" width="160" height="84" rx="12"/>
+    <text class="accent" x="58" y="148">INPUT</text>
+    <text class="heading" x="58" y="177">Audio In</text>
+
+    <rect class="node" x="250" y="120" width="190" height="84" rx="12"/>
+    <text class="accent" x="268" y="148">LEVEL</text>
+    <text class="heading" x="268" y="177">Input Gain</text>
+    <text class="small" x="268" y="194">-24 to +24 dB</text>
+
+    <rect class="node" x="490" y="110" width="330" height="104" rx="12"/>
+    <text class="accent" x="510" y="138">INPUT COMPRESSOR</text>
+    <text class="heading" x="510" y="165">4:1 soft-knee + tube shaping</text>
+    <text class="body" x="510" y="187">-35 dB threshold | 20 ms attack | 10 ms release</text>
+    <text class="small" x="510" y="205">12.75 dB makeup gain</text>
+
+    <rect class="node" x="900" y="120" width="180" height="84" rx="12"/>
+    <text class="accent" x="920" y="148">CROSSOVER</text>
+    <text class="heading" x="920" y="177">4-band split</text>
+
+    <path class="wire" d="M200 162 H250"/>
+    <path class="wire" d="M440 162 H490"/>
+    <path class="wire" d="M820 162 H900"/>
+    <path class="wire" d="M990 204 V258"/>
+
+    <path class="dry-wire" d="M120 204 V238 H20 V918 H865"/>
+    <text class="small" x="34" y="896">Dry bypass path</text>
+  </g>
+
+  <g aria-label="Parallel frequency bands">
+    <path class="branch" d="M167 258 H1112"/>
+    <path class="wire" d="M167 258 V290"/>
+    <path class="wire" d="M482 258 V290"/>
+    <path class="wire" d="M797 258 V290"/>
+    <path class="wire" d="M1112 258 V290"/>
+
+    <rect class="panel band-low" x="30" y="290" width="275" height="202" rx="13"/>
+    <text class="band-heading" x="52" y="322">LOW</text>
+    <text class="accent" x="52" y="347">LPF &lt; 80 Hz</text>
+    <line class="divider" x1="52" y1="360" x2="283" y2="360"/>
+    <text class="body" x="52" y="385">Tube saturation: 8x</text>
+    <text class="body" x="52" y="409">85% wet mix</text>
+    <text class="body" x="52" y="433">2 ms delay</text>
+    <text class="small" x="52" y="461">One -6 dB repeat, no feedback</text>
+
+    <rect class="panel band-lowmid" x="345" y="290" width="275" height="202" rx="13"/>
+    <text class="band-heading" x="367" y="322">LOW-MID</text>
+    <text class="accent" x="367" y="347">BPF 80-300 Hz</text>
+    <line class="divider" x1="367" y1="360" x2="598" y2="360"/>
+    <text class="body" x="367" y="385">High-gain distortion</text>
+    <text class="body" x="367" y="409">Drive: 1-60x (24x default)</text>
+    <text class="body" x="367" y="433">Off by default; switchable</text>
+    <text class="small" x="367" y="461">Auto-compensated +6 dB makeup</text>
+
+    <rect class="panel band-highmid" x="660" y="290" width="275" height="202" rx="13"/>
+    <text class="band-heading" x="682" y="322">HIGH-MID</text>
+    <text class="accent" x="682" y="347">HPF &gt;= 300 Hz</text>
+    <line class="divider" x1="682" y1="360" x2="913" y2="360"/>
+    <text class="body" x="682" y="385">High-gain distortion</text>
+    <text class="body" x="682" y="409">Drive: 1-60x (24x default)</text>
+    <text class="body" x="682" y="433">Off by default; switchable</text>
+    <text class="small" x="682" y="461">Auto-compensated +6 dB makeup</text>
+
+    <rect class="panel band-high" x="975" y="290" width="275" height="202" rx="13"/>
+    <text class="band-heading" x="997" y="322">HIGH</text>
+    <text class="accent" x="997" y="347">HPF &gt;= 12 kHz</text>
+    <line class="divider" x1="997" y1="360" x2="1228" y2="360"/>
+    <text class="body" x="997" y="385">Tube saturation: 12x</text>
+    <text class="body" x="997" y="409">100% wet mix</text>
+    <text class="body" x="997" y="433">5 ms delay</text>
+    <text class="small" x="997" y="461">One -6 dB repeat, no feedback</text>
+
+    <path class="wire" d="M167 492 V535"/>
+    <path class="wire" d="M482 492 V535"/>
+    <path class="wire" d="M797 492 V535"/>
+    <path class="wire" d="M1112 492 V535"/>
+    <path class="branch" d="M167 535 H1112"/>
+    <path class="merge" d="M640 535 V558"/>
+    <rect class="panel" x="520" y="558" width="240" height="58" rx="12"/>
+    <text class="heading" x="640" y="594" text-anchor="middle">Band sum</text>
+  </g>
+
+  <g aria-label="Post-band processing">
+    <path class="merge" d="M640 616 V642 H127 V670"/>
+
+    <rect class="node" x="35" y="670" width="185" height="130" rx="12"/>
+    <text class="accent" x="53" y="698">BUS GLUE</text>
+    <text class="heading" x="53" y="727">3:1 compressor</text>
+    <text class="body" x="53" y="751">-12 dB threshold</text>
+    <text class="body" x="53" y="772">Makeup gain: +6 dB</text>
+    <text class="small" x="53" y="792">20 ms attack / 10 ms release</text>
+
+    <rect class="node" x="235" y="670" width="175" height="130" rx="12"/>
+    <text class="accent" x="253" y="698">PRE-EQ</text>
+    <text class="heading" x="253" y="727">High shelf</text>
+    <text class="body" x="253" y="751">+12 dB at 2 kHz</text>
+
+    <rect class="node" x="425" y="670" width="185" height="130" rx="12"/>
+    <text class="accent" x="443" y="698">POST EQ</text>
+    <text class="heading" x="443" y="727">5-band EQ</text>
+    <text class="body" x="443" y="751">60 Hz low shelf</text>
+    <text class="body" x="443" y="772">100 / 300 / 2k peaks</text>
+    <text class="small" x="443" y="792">4k Presence high shelf</text>
+
+    <rect class="node" x="625" y="670" width="220" height="130" rx="12"/>
+    <text class="accent" x="643" y="698">CAB SIM</text>
+    <text class="heading" x="643" y="727">IR convolution</text>
+    <text class="small" x="643" y="751">2x12 - Bright, Dark, Medium</text>
+    <text class="small" x="643" y="775">4x12 - Bright, Dark, Medium</text>
+    <text class="small" x="643" y="792">Default: 4x12 - Medium</text>
+
+    <rect class="node" x="860" y="670" width="155" height="130" rx="12"/>
+    <text class="accent" x="878" y="698">DC BLOCKER</text>
+    <text class="heading" x="878" y="727">10 Hz HPF</text>
+
+    <rect class="node" x="1030" y="670" width="215" height="130" rx="12"/>
+    <text class="accent" x="1048" y="698">FINAL LEVEL</text>
+    <text class="heading" x="1048" y="727">Output Volume</text>
+    <text class="body" x="1048" y="751">-24 to +24 dB</text>
+    <text class="small" x="1048" y="775">Then +/-1.5 sample clamp</text>
+
+    <path class="wire" d="M220 735 H235"/>
+    <path class="wire" d="M410 735 H425"/>
+    <path class="wire" d="M610 735 H625"/>
+    <path class="wire" d="M845 735 H860"/>
+    <path class="wire" d="M1015 735 H1030"/>
+
+    <path class="wire" d="M1137 800 V850 H995 V880"/>
+    <rect class="node" x="865" y="880" width="260" height="80" rx="12"/>
+    <text class="accent" x="995" y="908" text-anchor="middle">HOST BYPASS</text>
+    <text class="heading" x="995" y="936" text-anchor="middle">50 ms dry/wet crossfade</text>
+    <path class="wire" d="M1125 920 H1150"/>
+
+    <rect class="node" x="1150" y="890" width="100" height="60" rx="12"/>
+    <text class="accent" x="1200" y="915" text-anchor="middle">OUTPUT</text>
+    <text class="body" x="1200" y="936" text-anchor="middle">Mono / stereo</text>
+  </g>
+
+  <text class="small" x="40" y="1010">Bypass keeps the DSP running; the original input is crossfaded with the processed signal at the output.</text>
+</svg>
