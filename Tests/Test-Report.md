@@ -26,7 +26,7 @@ saturations, compressors, pre-EQ shelf, and cabinet response remain active, so
 this is the complete plug-in response for those settings, not an isolated EQ
 measurement.
 
-![Measured frequency response and wrapped phase](Plugin-Response-Phase.svg)
+![Measured frequency response and wrapped phase](Response-Phase.svg)
 
 With each EQ band set to +6 dB, the measured target-band change was +5.0 dB
 (Sub at 40 Hz), +6.0 dB (Bass at 100 Hz), +6.0 dB (Mid at 300 Hz), +6.0 dB
@@ -46,7 +46,7 @@ A 10,026.4 Hz, 0.4-peak sine was rendered with the cabinet disabled and the
 switchable mid-band distortion off. A 65,536-sample exact-bin DFT measured
 harmonic bins after a one-second warm-up.
 
-![Measured saturation harmonics and aliased components](Plugin-Harmonics.svg)
+![Measured saturation harmonics and aliased components](Harmonics.svg)
 
 The third harmonic lies above Nyquist and appears folded back into the audible
 band. This confirms measurable aliasing for this nonlinear test signal. The
@@ -61,7 +61,7 @@ were disabled. The plot shows output/input RMS gain measured in successive
 10 ms windows. The initial 200 ms and windows straddling either input step are
 omitted to exclude startup settling and mixed-level measurements.
 
-![Compressor attack and release envelope](Plugin-Dynamics.svg)
+![Compressor attack and release envelope](Dynamics.svg)
 
 The quiet baseline was +6.9 dB; gain was +2.2 dB at 10 ms into attack and
 -0.7 dB at the settled high level. At 10 ms into release it was +6.6 dB, and
@@ -101,15 +101,3 @@ difference between bypass output and dry input was `0.0`.
 - All EQ target-band checks and the response, harmonic, attack/release, DC, and
   settled-bypass assertions passed in the final run.
 
-## Reproduce
-
-From the project directory in PowerShell:
-
-```powershell
-cmake -S . -B build -A x64
-cmake --build build --config Release --target DDGAmp_Validation
-.\build\Release\DDGAmp_Validation.exe
-```
-
-The CMake project also registers the executable as the
-`DDGAmp_OfflineValidation` CTest test.
