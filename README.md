@@ -8,7 +8,7 @@ It suites very well guitar and bass but feel free to try any other instrument.
 Currently only windows is supported. 
 
 ## For the internal anatomy of the plugin check:
-https://github.com/drezinhoaudio/DDGAmp/blob/main/DSP-Reference.md
+https://github.com/drezinhoaudio/DDGAmp/blob/main/Documentation/DSP-Reference.md
 
 ## How to use/install:
 Download the "DDG Amp.zip" file.
