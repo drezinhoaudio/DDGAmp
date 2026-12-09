@@ -4,6 +4,7 @@ Drezinho Digital Guitar Amplifier is an audio plugin ready to use on your daw fo
 <img width="1181" height="808" alt="image" src="https://github.com/user-attachments/assets/109a419d-6507-47a3-a20e-5f7d81bdadfb" />
 
 It suites very well guitar and bass but feel free to try any other instrument.
+The plugin colors the sound by adding harmonics. 
 
 Currently only windows is supported. 
 
